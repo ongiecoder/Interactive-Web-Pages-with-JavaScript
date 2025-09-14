@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive Web Page</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Welcome to Ongie’s Interactive Page ✨</h1>
+    <button id="toggle-mode">🌙 Dark Mode</button>
+  </header>
+
+  <main>
+    <!-- Counter Section -->
+    <section class="counter-section">
+      <h2>🎮 Counter Game</h2>
+      <p>Count: <span id="count">0</span></p>
+      <button id="increment">➕ Increment</button>
+      <button id="decrement">➖ Decrement</button>
+      <button id="reset">🔄 Reset</button>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq">
+      <h2>❓ Frequently Asked Questions</h2>
+      <div class="faq-item">
+        <button class="faq-question">What is Thee Journey?</button>
+        <p class="faq-answer">A platform focused on innovation, youth empowerment, and social change.</p>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">How can I get involved?</button>
+        <p class="faq-answer">Follow @OngieGusha and join our community work and storytelling journey.</p>
+      </div>
+    </section>
+
+    <!-- Form Section -->
+    <section class="form-section">
+      <h2>📋 Sign Up</h2>
+      <form id="signup-form" novalidate>
+        <label>Name: <input type="text" id="name" /></label>
+        <small class="error" id="name-error"></small>
+
+        <label>Email: <input type="email" id="email" /></label>
+        <small class="error" id="email-error"></small>
+
+        <label>Password: <input type="password" id="password" /></label>
+        <small class="error" id="password-error"></small>
+
+        <button type="submit">Submit</button>
+        <p id="form-success" class="success"></p>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
+ 
